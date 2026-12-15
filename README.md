@@ -2,7 +2,7 @@
 
 <p align="center">个人开发者，做本地优先、开源、无账号无遥测的创作与效率工具。</p>
 
-## 代表项目
+## 项目
 
 ### 点织 Dotweave
 
@@ -18,31 +18,10 @@
 本地优先的大纲双链笔记：块编辑器、双链、属性标签、中文与拼音检索、自带 key 的 AI 助手；Windows 与 Android，无账号无云服务。  
 [phonedu/Moqi-notes](https://github.com/phonedu/Moqi-notes)
 
-### Skein
+### Textus
 
 新一代集成写作环境：文档、AI 与插件并排；支持 macOS、Windows、Linux、iPhone 与 iPad。  
 [phonedu/Skein](https://github.com/phonedu/Skein)
-
-### Ton-flow
-
-开源 AI 短剧 / 漫剧制作工具：融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端与插件扩展。  
-[phonedu/Ton-flow](https://github.com/phonedu/Ton-flow)
-
-### FigCraft
-
-纯 Rust 的界面设计与原型工具，探索协作式设计工作流的开源实现。  
-[phonedu/figcraft-Vs](https://github.com/phonedu/figcraft-Vs)
-
-### AI 一人公司
-
-本地优先的桌面 AI 工作台（Electron + React + Pi SDK）。  
-[phonedu/ai-company](https://github.com/phonedu/ai-company)
-
-### 更多
-
-- [Craft Anything](https://github.com/phonedu/craft-anything-V) — 理解软件如何运作，并打造自己的版本
-- [rea-V](https://github.com/phonedu/rea-V) — 用 Agent 从应用行为到原生二进制进行逆向分析
-- [textus-plugins](https://github.com/phonedu/textus-plugins) / [skein-plugins](https://github.com/phonedu/skein-plugins) — 编辑器插件
 
 ## 支持
 
